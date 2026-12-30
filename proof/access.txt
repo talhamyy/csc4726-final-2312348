@@ -1,0 +1,5 @@
+ls: cannot open directory '/srv/sales348': Permission denied
+total 0
+-rw-rw---- 1 ali348 sales348 33 Dec 30 19:40 target.txt
+sales target 100
+checked by sara
