@@ -1,0 +1,17 @@
+Usage: sudo ./backup.sh team
+Exit status: 1
+/srv/nothing does not exist
+Exit status: 1
+tar: Removing leading `/' from member names
+tar: /srv/sales348: Cannot stat: Function not implemented
+
+
+tar: had to exit with failure status due to previous errors
+
+Retest after WSL1 GNU Tar the fix:
+/usr/local/bin/tar-wsl1: Removing leading `/' from member names
+
+Backup saved to /srv/backups/sales348_2026-12-30.tar.gz
+Exit status: 0
+srv/sales348/
+srv/sales348/target.txt
