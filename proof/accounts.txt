@@ -1,0 +1,24 @@
+Usage: sudo ./setup.sh N
+Exit status: 1
+Office setup complete
+sales348 already exists
+hr348 already exists
+ali348 already exists
+ali348 is already in sales348
+sara348 already exists
+sara348 is already in sales348
+omar348 already exists
+omar348 is already in hr348
+zara348 already exists
+zara348 is already in hr348
+/srv/sales348 already exists
+/srv/hr348 already exists
+/srv/backups already exists
+Office setup complete
+uid=1001(ali348) gid=1003(ali348) groups=1003(ali348),1001(sales348)
+uid=1002(sara348) gid=1004(sara348) groups=1004(sara348),1001(sales348)
+uid=1003(omar348) gid=1005(omar348) groups=1005(omar348),1002(hr348)
+uid=1004(zara348) gid=1006(zara348) groups=1006(zara348),1002(hr348)
+drwx------ 1 root root     512 Dec 30 19:14 /srv/backups
+drwxrws--- 1 root hr348    512 Dec 30 19:14 /srv/hr348
+drwxrws--- 1 root sales348 512 Dec 30 19:14 /srv/sales348
