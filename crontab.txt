@@ -1,0 +1,2 @@
+30 2 * * * /home/talha/csc4726-final-2312348/backup.sh sales348
+30 2 * * * /home/talha/csc4726-final-2312348/backup.sh hr348
